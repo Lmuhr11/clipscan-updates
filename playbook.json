@@ -1,5 +1,5 @@
 {
- "version": "1",
+ "version": "3",
  "rules": [
   "Start the clip earlier so the setup is included. Show what led up to the punchline, like the song he is reacting to, the girl's reaction, or the chat message he reads.",
   "Do not end the clip right after the punchline. Keep the reactions and the payoff that come after it.",
@@ -7,7 +7,13 @@
   "Leave extra room before and after the key moment. Clips cut too close feel cut short.",
   "When he reacts to a song, show enough of the song to make the reaction make sense. Do not show only half of it.",
   "Skip clips that start or land in the middle of a bit with no setup or payoff.",
-  "Favor moments where strangers react to him live, especially surprising ones like the unison answer. Start a little before the reaction so the buildup is included."
+  "Favor moments where strangers react to him live, especially surprising ones like the unison answer. Start a little before the reaction so the buildup is included.",
+  "In call and Omegle bits the laugh is the punchline plus the awkward silence after it. Keep the pause and the other face reacting; never cut the silence out.",
+  "For storytimes, start on the first wild detail, not on the warm-up, and let it run as one take until the punchline lands.",
+  "Stretched storytimes: cut every pause and join the jump cuts with a quick dissolve of about four frames, not a hard cut. Keep the stream's chat in frame.",
+  "Stretched storytimes: punch every other part in slightly after a jump cut, so the jumps look on purpose.",
+  "Omegle edits: change faces with a short dissolve most of the time; hard-cut only on a sudden reaction.",
+  "Omegle memes go in on a white flash and out on a white flash. Two meme clips can run back to back. The song starts on the first meme and runs to the end."
  ],
  "creators": {}
 }
