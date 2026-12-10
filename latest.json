@@ -1,7 +1,7 @@
 {
-    "sha256":  "ee265dd637510c23e200e139a67bb0d3f02158b449326da7567b9b2dac76931f",
-    "url":  "https://github.com/Lmuhr11/clipscan-updates/releases/download/v1.1.0/ClipScan.zip",
-    "size_mb":  269,
-    "version":  "1.1.0",
-    "notes":  "First release: channel tags, Twitch sign-in, the shared playbook and one-click updates."
+    "sha256":  "d230ee4093e8eefde104b792a6fad486295e438c3435e9da5070975629cfac0a",
+    "url":  "https://github.com/Lmuhr11/clipscan-updates/releases/download/v1.2.0/ClipScan.zip",
+    "size_mb":  314,
+    "version":  "1.2.0",
+    "notes":  "Recycle bin, overlays with cameras and looks, speed, keyframes, face tracking, better Omegle shots, Stretched Omegle, face cam looks."
 }
