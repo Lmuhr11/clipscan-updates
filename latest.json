@@ -1,7 +1,7 @@
 {
-    "sha256":  "d230ee4093e8eefde104b792a6fad486295e438c3435e9da5070975629cfac0a",
-    "url":  "https://github.com/Lmuhr11/clipscan-updates/releases/download/v1.2.0/ClipScan.zip",
+    "sha256":  "9d3349f87645b050537f944f6698640112f7d324a5f5ebf1a8b079c51f076bb0",
+    "url":  "https://github.com/Lmuhr11/clipscan-updates/releases/download/v1.3.0/ClipScan.zip",
     "size_mb":  314,
-    "version":  "1.2.0",
-    "notes":  "Recycle bin, overlays with cameras and looks, speed, keyframes, face tracking, better Omegle shots, Stretched Omegle, face cam looks."
+    "version":  "1.3.0",
+    "notes":  "Twitch sign-in, up to 4 speakers, sharper caption timing, whole video as a layer, Blank layout, timeline multi-select, and automatic cuts you can see and edit."
 }
